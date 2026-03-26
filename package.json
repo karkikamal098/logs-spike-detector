@@ -1,0 +1,27 @@
+{
+  "name": "logspike",
+  "version": "0.1.0",
+  "description": "Detect log error spikes and fire alerts — no infra required",
+  "type": "module",
+  "bin": {
+    "logspike": "./logspike.js"
+  },
+  "files": [
+    "logspike.js",
+    "src/",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "logs",
+    "monitoring",
+    "alerting",
+    "devops",
+    "observability",
+    "spike",
+    "error-detection"
+  ],
+  "license": "MIT"
+}
